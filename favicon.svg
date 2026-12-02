@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Stick Ledger">
+  <rect width="32" height="32" rx="7" fill="#FAF6EE"/>
+  <rect x="1.4" y="1.4" width="29.2" height="29.2" rx="6" fill="none" stroke="#1A1A1A" stroke-width="1.6"/>
+  <circle cx="16" cy="11" r="5.2" fill="#FAF6EE" stroke="#1A1A1A" stroke-width="1.8"/>
+  <circle cx="14.2" cy="10.6" r="0.9" fill="#1A1A1A"/>
+  <circle cx="17.9" cy="10.6" r="0.9" fill="#1A1A1A"/>
+  <path d="M13.6 13.2c.8-.7 1.6-1 2.4-1s1.6.3 2.5 1" fill="none" stroke="#1A1A1A" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M16 16.2v4.2" fill="none" stroke="#1A1A1A" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="10.2" y="19.2" width="11.6" height="7.4" rx="1.2" fill="#F2B705" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M16 19.2v7.4" stroke="#1A1A1A" stroke-width="1"/>
+</svg>

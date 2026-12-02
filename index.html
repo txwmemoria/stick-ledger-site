@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        var toolMap = {
+          real: "/real-return/",
+          compound: "/compound-vs-inflation/",
+          cash: "/cash-purchasing-power/",
+          "purchasing-power": "/cash-purchasing-power/",
+          "4-percent": "/4-percent-rule/",
+          "4percent": "/4-percent-rule/",
+          "four-percent": "/4-percent-rule/",
+          retirement: "/4-percent-rule/",
+          fire: "/4-percent-rule/"
+        };
+        var hashMap = {
+          compound: "/compound-vs-inflation/",
+          "compound-interest": "/compound-vs-inflation/",
+          ep04: "/compound-vs-inflation/",
+          real: "/real-return/",
+          "real-return": "/real-return/",
+          ep03: "/real-return/",
+          cash: "/cash-purchasing-power/",
+          ep02: "/cash-purchasing-power/",
+          "4-percent": "/4-percent-rule/",
+          "4percent": "/4-percent-rule/",
+          "four-percent": "/4-percent-rule/",
+          fire: "/4-percent-rule/",
+          retirement: "/4-percent-rule/",
+          ep05: "/4-percent-rule/"
+        };
+        var params = new URLSearchParams(window.location.search);
+        var rawTool = params.get("tool");
+        var tool = rawTool ? rawTool.trim().toLowerCase() : "";
+        var dest = tool ? toolMap[tool] : undefined;
+        if (!tool) {
+          var hashId = (window.location.hash || "").replace(/^#/, "").split("&")[0].trim().toLowerCase();
+          if (hashId) dest = hashMap[hashId];
+          if (!dest && params.has("amount") && (params.has("from") || params.has("to"))) {
+            dest = "/cash-purchasing-power/";
+          }
+        }
+        if (dest) {
+          params.delete("tool");
+          var remaining = params.toString();
+          window.location.replace(dest + (remaining ? "?" + remaining : "") + window.location.hash);
+        }
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#FAF6EE" />
+    <title>Stick Ledger — Free Plain-English Money &amp; Economics Calculators</title>
+    <meta
+      name="description"
+      content="Everyday money &amp; economics, drawn simply. Four free educational calculators for cash purchasing power, real return after tax, compound interest vs. inflation, and the 4% rule."
+    />
+    <link rel="canonical" href="https://ledger.sdkpod.com/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Stick Ledger" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://ledger.sdkpod.com/" />
+    <meta property="og:title" content="Stick Ledger — Free Plain-English Money &amp; Economics Calculators" />
+    <meta
+      property="og:description"
+      content="Everyday money &amp; economics, drawn simply. Four free educational calculators for cash purchasing power, real return, compound interest vs. inflation, and the 4% rule."
+    />
+    <meta property="og:image" content="https://ledger.sdkpod.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Stick Ledger hand-drawn financial calculators: cash purchasing power, real return, compound interest vs. inflation, and the 4% rule."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Stick Ledger — Free Plain-English Money &amp; Economics Calculators" />
+    <meta
+      name="twitter:description"
+      content="Everyday money &amp; economics, drawn simply. Four free educational calculators for cash purchasing power, real return, compound interest vs. inflation, and the 4% rule."
+    />
+    <meta name="twitter:image" content="https://ledger.sdkpod.com/og.png" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Stick Ledger","url":"https://ledger.sdkpod.com/","description":"Everyday money & economics, drawn simply. Four free educational calculators for cash purchasing power, real return after tax, compound interest vs. inflation, and the 4% rule.","publisher":{"@type":"Organization","name":"Stick Ledger","url":"https://ledger.sdkpod.com/","sameAs":"https://www.youtube.com/@stickledger"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Stick Ledger Financial Calculators","itemListElement":[{"@type":"ListItem","position":1,"name":"Cash Purchasing Power","url":"https://ledger.sdkpod.com/cash-purchasing-power/","description":"What a pile of U.S. dollars from 1970–2026 can still buy, and what that same basket costs today."},{"@type":"ListItem","position":2,"name":"Real Return (After Tax & Inflation)","url":"https://ledger.sdkpod.com/real-return/","description":"What a stated interest rate actually leaves in today's dollars after tax on the interest and inflation."},{"@type":"ListItem","position":3,"name":"Compound vs. Inflation","url":"https://ledger.sdkpod.com/compound-vs-inflation/","description":"What a compounding lump sum and monthly deposits leave in today's purchasing power after inflation."},{"@type":"ListItem","position":4,"name":"4% Rule / Safe Withdrawal","url":"https://ledger.sdkpod.com/4-percent-rule/","description":"What an inflation-adjusted retirement withdrawal pays over time, and how early crashes or inflation test it."}]}</script>
+    <script type="module" crossorigin src="/assets/hub-BKrrecYP.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/mount-CwPF7wPf.js">
+    <link rel="stylesheet" crossorigin href="/assets/mount-BFbEqniF.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div class="page">
+        <h1>Stick Ledger Calculators</h1>
+        <p>Enable JavaScript to use the interactive calculators. Educational tools only — not financial advice.</p>
+        <ul>
+          <li><a href="/cash-purchasing-power/">Ep 02 — Cash Purchasing Power Calculator</a></li>
+          <li><a href="/real-return/">Ep 03 — Real Return Calculator (After Tax &amp; Inflation)</a></li>
+          <li><a href="/compound-vs-inflation/">Ep 04 — Compound Interest vs. Inflation Calculator</a></li>
+          <li><a href="/4-percent-rule/">Ep 05 — 4% Rule Retirement Withdrawal Calculator</a></li>
+          <li><a href="https://www.youtube.com/@stickledger">Stick Ledger on YouTube</a></li>
+        </ul>
+      </div>
+    </noscript>
+  </body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#FAF6EE" />
+    <title>Real Return Calculator (After Tax &amp; Inflation) — Stick Ledger</title>
+    <meta
+      name="description"
+      content="Calculate your true real return after taxes on interest and inflation using the exact Fisher equation. Compare bank balance vs. purchasing power."
+    />
+    <link rel="canonical" href="https://ledger.sdkpod.com/real-return/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Stick Ledger" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://ledger.sdkpod.com/real-return/" />
+    <meta property="og:title" content="Real Return Calculator (After Tax &amp; Inflation) — Stick Ledger" />
+    <meta
+      property="og:description"
+      content="Calculate your true real return after taxes on interest and inflation using the exact Fisher equation. Compare bank balance vs. purchasing power."
+    />
+    <meta property="og:image" content="https://ledger.sdkpod.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Stick Ledger Real Return Calculator comparing nominal bank balance against real purchasing power after tax and inflation."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Real Return Calculator (After Tax &amp; Inflation) — Stick Ledger" />
+    <meta
+      name="twitter:description"
+      content="Calculate your true real return after taxes on interest and inflation using the exact Fisher equation. Compare bank balance vs. purchasing power."
+    />
+    <meta name="twitter:image" content="https://ledger.sdkpod.com/og.png" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Real Return (After Tax & Inflation) Calculator — Stick Ledger","url":"https://ledger.sdkpod.com/real-return/","description":"Calculate your true real return after taxes on interest and inflation using the exact Fisher equation. Compare bank balance vs. purchasing power.","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Stick Ledger","url":"https://ledger.sdkpod.com/","sameAs":"https://www.youtube.com/@stickledger"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is real return after tax and inflation?","acceptedAnswer":{"@type":"Answer","text":"Real return measures how much your purchasing power actually grows (or shrinks) after paying tax on interest earned and adjusting the ending balance for inflation. A rising bank balance can still have a negative real return if prices climb faster than your after-tax yield."}},{"@type":"Question","name":"Why use the Fisher equation instead of subtracting inflation?","acceptedAnswer":{"@type":"Answer","text":"Simple subtraction (after-tax rate minus inflation) is only an approximation because inflation erodes both your original principal and the interest you earned. The exact Fisher formula — (1 + after-tax rate) ÷ (1 + inflation) − 1 — divides the entire ending balance by the new price level."}},{"@type":"Question","name":"Can a 5% interest rate still lose purchasing power?","acceptedAnswer":{"@type":"Answer","text":"Yes. At 5% nominal interest, a 22% tax rate on interest leaves a 3.9% after-tax yield. If inflation runs at 5%, the real return is (1.039 ÷ 1.05) − 1 = −1.05%, so $10,000 grows to $10,390 on the statement but buys only $9,895.24 of today's basket."}},{"@type":"Question","name":"Are taxes paid every year in this calculator?","acceptedAnswer":{"@type":"Answer","text":"Yes. Like a taxable savings account, CD, or money market fund, this model taxes the interest each year out of the balance so only the after-tax interest compounds. Tax-advantaged accounts such as a Roth IRA can be modeled by setting the tax rate to 0%."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ledger.sdkpod.com/"},{"@type":"ListItem","position":2,"name":"Real Return (After Tax & Inflation)","item":"https://ledger.sdkpod.com/real-return/"}]}</script>
+    <script type="module" crossorigin src="/assets/real-return-BQVb3Vba.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/mount-CwPF7wPf.js">
+    <link rel="modulepreload" crossorigin href="/assets/ToolGuide-BF0-6pX8.js">
+    <link rel="modulepreload" crossorigin href="/assets/query-kmKO4HtS.js">
+    <link rel="modulepreload" crossorigin href="/assets/realReturn-CTa0gcnu.js">
+    <link rel="stylesheet" crossorigin href="/assets/mount-BFbEqniF.css">
+  </head>
+  <body>
+    <div id="root">
+      <div class="page static-fallback">
+        <main>
+          <section class="tool-guide" aria-labelledby="guide-title">
+            <p class="kicker">Ep 03 · Plain-English guide</p>
+            <h2 id="guide-title">How real return after tax and inflation works</h2>
+            <div class="guide-body">
+          <p>A savings account or bond quotes a nominal interest rate — the sticker number printed on the ad. Two quiet deductions sit between that sticker rate and what your money actually buys later: taxes owed on the interest you earn, and inflation raising the price of everything in the store.</p>
+          <p>First, taxes reduce the interest you keep each year: after-tax rate = nominal rate × (1 − tax rate). Notice that tax is owed on nominal interest even when inflation eats all of your purchasing power. Next, the exact Fisher equation converts that after-tax rate into real purchasing power: real return = (1 + after-tax rate) ÷ (1 + inflation) − 1.</p>
+          <p>Because inflation applies to your entire ending balance — principal plus after-tax interest — dividing by (1 + inflation) gives a slightly different result than simply subtracting inflation. Over multiple years, even a small negative real return compounds quietly against cash left sitting. Educational tool only — not tax or financial advice.</p>
+            </div>
+            <div class="faq-block">
+              <h3>Real return FAQ</h3>
+          <details class="faq-item">
+            <summary>What is real return after tax and inflation?</summary>
+            <p>Real return measures how much your purchasing power actually grows (or shrinks) after paying tax on interest earned and adjusting the ending balance for inflation. A rising bank balance can still have a negative real return if prices climb faster than your after-tax yield.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Why use the Fisher equation instead of subtracting inflation?</summary>
+            <p>Simple subtraction (after-tax rate minus inflation) is only an approximation because inflation erodes both your original principal and the interest you earned. The exact Fisher formula — (1 + after-tax rate) ÷ (1 + inflation) − 1 — divides the entire ending balance by the new price level.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can a 5% interest rate still lose purchasing power?</summary>
+            <p>Yes. At 5% nominal interest, a 22% tax rate on interest leaves a 3.9% after-tax yield. If inflation runs at 5%, the real return is (1.039 ÷ 1.05) − 1 = −1.05%, so $10,000 grows to $10,390 on the statement but buys only $9,895.24 of today's basket.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Are taxes paid every year in this calculator?</summary>
+            <p>Yes. Like a taxable savings account, CD, or money market fund, this model taxes the interest each year out of the balance so only the after-tax interest compounds. Tax-advantaged accounts such as a Roth IRA can be modeled by setting the tax rate to 0%.</p>
+          </details>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+    <noscript>
+      <div class="page">
+        <p>
+          Enable JavaScript to run the interactive Real Return calculator.
+          <a href="/">All Stick Ledger calculators</a> · <a href="https://www.youtube.com/@stickledger">YouTube</a>
+        </p>
+      </div>
+    </noscript>
+  </body>
+</html>

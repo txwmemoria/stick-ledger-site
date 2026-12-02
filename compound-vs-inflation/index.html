@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#FAF6EE" />
+    <title>Compound Interest vs. Inflation Calculator — Stick Ledger</title>
+    <meta
+      name="description"
+      content="See what compound growth actually buys after inflation. Compare your nominal brokerage statement against real purchasing power in today's dollars."
+    />
+    <link rel="canonical" href="https://ledger.sdkpod.com/compound-vs-inflation/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Stick Ledger" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://ledger.sdkpod.com/compound-vs-inflation/" />
+    <meta property="og:title" content="Compound Interest vs. Inflation Calculator — Stick Ledger" />
+    <meta
+      property="og:description"
+      content="See what compound growth actually buys after inflation. Compare your nominal brokerage statement against real purchasing power in today's dollars."
+    />
+    <meta property="og:image" content="https://ledger.sdkpod.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Stick Ledger Compound Interest vs. Inflation Calculator comparing nominal statement balance with today's purchasing power."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Compound Interest vs. Inflation Calculator — Stick Ledger" />
+    <meta
+      name="twitter:description"
+      content="See what compound growth actually buys after inflation. Compare your nominal brokerage statement against real purchasing power in today's dollars."
+    />
+    <meta name="twitter:image" content="https://ledger.sdkpod.com/og.png" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Compound vs. Inflation Calculator — Stick Ledger","url":"https://ledger.sdkpod.com/compound-vs-inflation/","description":"See what compound growth actually buys after inflation. Compare your nominal brokerage statement against real purchasing power in today's dollars.","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Stick Ledger","url":"https://ledger.sdkpod.com/","sameAs":"https://www.youtube.com/@stickledger"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why is my real balance so much smaller than my nominal balance?","acceptedAnswer":{"@type":"Answer","text":"Inflation compounds alongside your investments. Over 30 years at 3% inflation, every future dollar buys only about 41 cents of today's goods. The gap between your brokerage statement and real purchasing power is not a market crash — it is the rising cost of the future basket."}},{"@type":"Question","name":"How does this calculator combine nominal return and inflation?","acceptedAnswer":{"@type":"Answer","text":"It compounds your starting lump sum and optional monthly deposits at the nominal return, then divides the ending balance by (1 + inflation)^years. For a lump sum with no monthly deposits, this equals compounding directly at the Fisher real rate: (1 + nominal) ÷ (1 + inflation) − 1."}},{"@type":"Question","name":"How are monthly contributions compounded?","acceptedAnswer":{"@type":"Answer","text":"Monthly deposits are added at the end of each month and earn the equivalent monthly rate, (1 + annual return)^(1/12) − 1, so twelve monthly slices still multiply to the exact annual return you entered."}},{"@type":"Question","name":"Does this calculator include investment taxes or fund fees?","acceptedAnswer":{"@type":"Answer","text":"No. It isolates nominal compounding versus price inflation using constant illustrative rates. Real-world accounts also face fund expense ratios, taxes on dividends or capital gains, and uneven year-to-year market returns."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ledger.sdkpod.com/"},{"@type":"ListItem","position":2,"name":"Compound vs. Inflation","item":"https://ledger.sdkpod.com/compound-vs-inflation/"}]}</script>
+    <script type="module" crossorigin src="/assets/compound-vs-inflation-DN06cKW3.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/mount-CwPF7wPf.js">
+    <link rel="modulepreload" crossorigin href="/assets/ToolGuide-BF0-6pX8.js">
+    <link rel="modulepreload" crossorigin href="/assets/realReturn-CTa0gcnu.js">
+    <link rel="stylesheet" crossorigin href="/assets/mount-BFbEqniF.css">
+  </head>
+  <body>
+    <div id="root">
+      <div class="page static-fallback">
+        <main>
+          <section class="tool-guide" aria-labelledby="guide-title">
+            <p class="kicker">Ep 04 · Plain-English guide</p>
+            <h2 id="guide-title">How compound interest vs. inflation works</h2>
+            <div class="guide-body">
+          <p>Compound growth makes a brokerage statement look huge over 20, 30, or 40 years because returns earn returns on top of earlier gains. At 8% a year, $100,000 grows past $1,006,000 in 30 years — a headline that makes long-term compounding famous.</p>
+          <p>The catch is that prices compound over the exact same years. At 3% annual inflation, the price of the everyday basket multiplies by 1.03^30 (about 2.43×) over three decades. Dividing the $1,006,266 ending statement by that price level leaves roughly $414,568 in today's purchasing power — still real wealth above what you put in, yet more than half the statement figure is simply the higher future price level.</p>
+          <p>This calculator compounds your starting lump sum annually, adds optional month-end contributions at the equivalent monthly slice of the annual rate, and deflates the ending balance to today's dollars. Constant rates are chalkboard math for intuition, not a forecast of market returns. Taxes and fees are not included. Educational tool only — not financial advice.</p>
+            </div>
+            <div class="faq-block">
+              <h3>Compound interest vs. inflation FAQ</h3>
+          <details class="faq-item">
+            <summary>Why is my real balance so much smaller than my nominal balance?</summary>
+            <p>Inflation compounds alongside your investments. Over 30 years at 3% inflation, every future dollar buys only about 41 cents of today's goods. The gap between your brokerage statement and real purchasing power is not a market crash — it is the rising cost of the future basket.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How does this calculator combine nominal return and inflation?</summary>
+            <p>It compounds your starting lump sum and optional monthly deposits at the nominal return, then divides the ending balance by (1 + inflation)^years. For a lump sum with no monthly deposits, this equals compounding directly at the Fisher real rate: (1 + nominal) ÷ (1 + inflation) − 1.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How are monthly contributions compounded?</summary>
+            <p>Monthly deposits are added at the end of each month and earn the equivalent monthly rate, (1 + annual return)^(1/12) − 1, so twelve monthly slices still multiply to the exact annual return you entered.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does this calculator include investment taxes or fund fees?</summary>
+            <p>No. It isolates nominal compounding versus price inflation using constant illustrative rates. Real-world accounts also face fund expense ratios, taxes on dividends or capital gains, and uneven year-to-year market returns.</p>
+          </details>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+    <noscript>
+      <div class="page">
+        <p>
+          Enable JavaScript to run the interactive Compound Interest vs. Inflation calculator.
+          <a href="/">All Stick Ledger calculators</a> · <a href="https://www.youtube.com/@stickledger">YouTube</a>
+        </p>
+      </div>
+    </noscript>
+  </body>
+</html>
